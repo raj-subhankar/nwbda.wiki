@@ -2,15 +2,15 @@
 [[screenshots/mainactivity.PNG]]
 
 ###Material Design features implemented
-1. Navigation Drawer
+###1. Navigation Drawer
 
 [[screenshots/drawer.PNG]]
 
-2. Collapsing toolbar
+###2. Collapsing toolbar
 
 [[screenshots/mainactivity.PNG]] [[screenshots/mainactivitycollapsed.PNG]]
 
-3. Tab Layout
+###3. Tab Layout
 
 [[screenshots/tab.PNG]]
 
