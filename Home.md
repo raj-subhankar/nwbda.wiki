@@ -3,8 +3,17 @@
 
 ###Material Design features implemented
 1. Navigation Drawer
+
+[[screenshots/drawer.PNG]]
+
 2. Collapsing toolbar
-3. Tab Layout![collapsing toolbar](http://gfycat.com/DirtyWastefulBear)![collapsing toolbar](http://gfycat.com/DirtyWastefulBear)![collapsing toolbar](http://gfycat.com/DirtyWastefulBear)![collapsing toolbar](http://gfycat.com/DirtyWastefulBear)![collapsing toolbar](http://gfycat.com/DirtyWastefulBear)![collapsing toolbar](http://gfycat.com/DirtyWastefulBear)![collapsing toolbar](http://gfycat.com/DirtyWastefulBear)![](http://gfycat.com/DirtyWastefulBear)![](http://gfycat.com/DirtyWastefulBear)
+
+[[screenshots/mainactivity.PNG]] [[screenshots/mainactivitycollapsed.PNG]]
+
+3. Tab Layout
+
+[[screenshots/tab.PNG]]
+
 
 
 
